@@ -162,11 +162,11 @@
 
     // 조명
     scene.add(
-      new THREE.HemisphereLight(0xffffff, 0x444444, 10)
+      new THREE.HemisphereLight(0xffffff, 0x444444, 20)
     ); 
     // 환경라이트, 수치가 밝기
     const directionalLight = new THREE.DirectionalLight(
-      0xffffff, 20
+      0xffffff, 30
     );
     
     directionalLight.position.set(1, 2, 3, 4);
